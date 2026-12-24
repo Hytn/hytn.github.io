@@ -55,7 +55,7 @@ education:
     start: 2014-09-01
     end: 2018-06-30
     summary: |
-      本科学习主要围绕水下机器人、传感器、机器人构型与力学展开，并开展了图像识别相关研究。导师：岳前进教授、贺明峰教授。在专业中排名第 1/74，并获评辽宁省优秀毕业生。
+      本科学习主要围绕水下机器人、传感器、机器人构型与力学展开，并开展了图像识别相关研究。导师：岳前进教授、贺明峰教授。
 
 experience:
   - role: 助理研究员
@@ -85,24 +85,6 @@ experience:
     end: 2023-04-30
     summary: |
       交叉信息研究院。我与[于洋](https://scholar.google.com/citations?user=JfA0a04AAAAJ&hl=en)教授合作研究 LLM 安全审计与 AI 决策偏差分析。
-
-skills:
-  - name: 研究
-    items:
-      - label: 大语言模型
-        level: 5
-      - label: 自主智能体
-        level: 5
-      - label: 强化学习
-        level: 5
-  - name: 工程
-    items:
-      - label: Python / PyTorch
-        level: 5
-      - label: 分布式训练
-        level: 4
-      - label: 系统架构
-        level: 4
 
 languages:
   - name: 中文
@@ -142,9 +124,4 @@ awards:
     awarder: 复旦大学
     date: "2024-06-01"
     summary: 我在博士期间多次获得学业优秀相关荣誉。
-    icon: hero/trophy
-  - title: 辽宁省优秀毕业生，专业排名第 1/74
-    awarder: 大连理工大学 / 辽宁省
-    date: "2018-06-01"
-    summary: 我以专业第 1/74 的成绩本科毕业。
     icon: hero/trophy
