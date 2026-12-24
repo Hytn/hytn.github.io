@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: "Research Assistant Professor @ SJTU | LLM Post-Training / AI4AI"
     # Site meta description for search engines and social sharing
-    description: "Haotian Chen - Research Assistant Professor at Shanghai Jiao Tong University working on LLM post-training for autonomous agents, agent memory, and AI4Research / AI4AI; technical advisor at MemTensor; former MiniCPM agent capability lead."
+    description: "Haotian Chen - Research Assistant Professor at Shanghai Jiao Tong University working on LLM post-training for autonomous agents, agent memory, and AI4Research / AI4AI."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: ""              # Twitter/X handle for Twitter Cards (without @)
