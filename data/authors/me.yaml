@@ -16,8 +16,6 @@ role: Research Assistant Professor · LLM Post-Training / AI4AI
 bio: |
   I am a Research Assistant Professor in the School of Artificial Intelligence at Shanghai Jiao Tong University. At [RethinkLab](https://thinklab.sjtu.edu.cn/index.html), I work with Prof. [Junchi Yan](https://thinklab.sjtu.edu.cn/index.html) on autonomous agents. I study how agents learn to use tools, remember what worked, and revise their plans during long research and engineering tasks.
 
-  I advise MemTensor on memory-native foundation models and led reinforcement learning for [MemT-1.0](/projects/memt-1.0/). At ModelBest (OpenBMB), I led agent development for [MiniCPM5](/projects/minicpm5/) and the release of [AgentCPM-Explore](/projects/agentcpm-explore/).
-
   I completed my postdoctoral research at [THUNLP](https://nlp.csai.tsinghua.edu.cn/) with Profs. [Zhiyuan Liu](https://nlp.csai.tsinghua.edu.cn/~lzy/) and [Maosong Sun](https://nlp.csai.tsinghua.edu.cn/staff/sms/). I earned my PhD in Data Science from Fudan University, advised by Prof. [Xiangdong Zhou](https://scholar.google.com/citations?user=QUrLihYAAAAJ&hl=en).
 
 affiliations:
@@ -66,12 +64,6 @@ experience:
     start: 2026-05-01
     summary: |
       School of Artificial Intelligence, [RethinkLab](https://thinklab.sjtu.edu.cn/index.html). I work with Prof. [Junchi Yan](https://thinklab.sjtu.edu.cn/index.html) on LLM post-training, autonomous agents and AI for research. I lead an NSFC Young Scientists Fund project (Category C), a sub-project in the national AI program and a sub-task in the National Key R&D Program of China.
-  - role: Technical Advisor
-    org: MemTensor
-    icon: hero/cpu-chip
-    start: 2026-09-01
-    summary: |
-      I work on agent memory and continual learning. I led reinforcement learning for [MemT-1.0 Nano and Flash](/projects/memt-1.0/), which together passed 100,000 downloads in their first week.
   - role: Postdoctoral Researcher
     org: Tsinghua University
     icon: brands/tsinghua
@@ -79,13 +71,6 @@ experience:
     end: 2026-04-30
     summary: |
       Department of Computer Science and Technology, [THUNLP](https://nlp.csai.tsinghua.edu.cn/). With Profs. [Zhiyuan Liu](https://nlp.csai.tsinghua.edu.cn/~lzy/) and [Maosong Sun](https://nlp.csai.tsinghua.edu.cn/staff/sms/), I studied how agents learn to select and use tools through reinforcement learning. I was a Tsinghua Shuimu Scholar.
-  - role: Agent Capability Lead
-    org: ModelBest (OpenBMB)
-    icon: hero/command-line
-    start: 2024-07-01
-    end: 2026-04-30
-    summary: |
-      I led agent development for [MiniCPM5](/projects/minicpm5/) (1B and 2B), including tool calling, multi-turn training and evaluation. I led the releases of MiniCPM4-MCP, AgentCPM-Explore and [AgentRL](/projects/agentrl/), and was responsible for training data for AgentCPM-GUI.
   - role: Research Intern
     org: Microsoft Research Asia
     icon: brands/msra

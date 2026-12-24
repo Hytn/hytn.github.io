@@ -16,8 +16,6 @@ role: 助理研究员 · LLM 后训练 / AI4AI
 bio: |
   我是上海交通大学人工智能学院助理研究员，在 [RethinkLab](https://thinklab.sjtu.edu.cn/index.html) 与[严骏驰](https://thinklab.sjtu.edu.cn/index.html)教授合作研究自主智能体。我关注智能体如何在长程科研与工程任务中学会使用工具、记住有效经验，并根据实验结果调整计划。
 
-  我担任记忆张量（MemTensor）技术顾问，负责 [MemT-1.0](/zh/projects/memt-1.0/) 的强化学习工作。此前在面壁智能（OpenBMB），我负责 [MiniCPM5](/zh/projects/minicpm5/) 的智能体能力建设，主导了 [AgentCPM-Explore](/zh/projects/agentcpm-explore/) 的研发与发布。
-
   我在清华大学 [THUNLP](https://nlp.csai.tsinghua.edu.cn/) 完成博士后研究，合作导师为[刘知远](https://nlp.csai.tsinghua.edu.cn/~lzy/)教授和[孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/)教授。我在复旦大学获得数据科学博士学位，导师为[周向东](https://scholar.google.com/citations?user=QUrLihYAAAAJ&hl=en)教授。
 
 affiliations:
@@ -66,12 +64,6 @@ experience:
     start: 2026-05-01
     summary: |
       人工智能学院 [RethinkLab](https://thinklab.sjtu.edu.cn/index.html)。我与[严骏驰](https://thinklab.sjtu.edu.cn/index.html)教授合作研究大模型后训练、自主智能体与科研智能。主持国家自然科学基金青年科学基金项目（C 类），担任新一代人工智能国家科技重大专项课题负责人、国家重点研发计划子课题负责人。
-  - role: 技术顾问
-    org: 记忆张量（MemTensor）
-    icon: hero/cpu-chip
-    start: 2026-09-01
-    summary: |
-      研究记忆原生基座模型、智能体记忆与持续学习。我负责 [MemT-1.0 Nano 和 Flash](/zh/projects/memt-1.0/) 的强化学习工作，两个模型开源首周合计下载超过 10 万次。
   - role: 博士后研究员
     org: 清华大学
     icon: brands/tsinghua
@@ -79,13 +71,6 @@ experience:
     end: 2026-04-30
     summary: |
       计算机科学与技术系 [THUNLP](https://nlp.csai.tsinghua.edu.cn/)。与[刘知远](https://nlp.csai.tsinghua.edu.cn/~lzy/)教授、[孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/)教授合作，研究如何通过强化学习让智能体学会选择和使用工具。入选清华大学“水木学者”计划。
-  - role: 智能体能力负责人
-    org: 面壁智能（OpenBMB）
-    icon: hero/command-line
-    start: 2024-07-01
-    end: 2026-04-30
-    summary: |
-      负责 [MiniCPM5](/zh/projects/minicpm5/)（1B 和 2B）的工具调用、多轮交互、强化学习与评测。主导 MiniCPM4-MCP、AgentCPM-Explore 和 [AgentRL](/zh/projects/agentrl/) 的研发与发布，负责 AgentCPM-GUI 训练数据构建。
   - role: 科研实习生
     org: 微软亚洲研究院
     icon: brands/msra
