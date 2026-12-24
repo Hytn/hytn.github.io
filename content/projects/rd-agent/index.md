@@ -1,7 +1,7 @@
 ---
 title: "RD-Agent"
 date: 2026-03-30
-summary: "Core Founding Member & Primary Coder — automated R&D agent for data science and finance; 15,100+ stars, Microsoft Build 2025 keynote"
+summary: "Founding team member and lead developer · RD-Agent automates experiments in data science and finance. Microsoft featured it in the Build 2025 keynote."
 tags:
   - AI4Research
   - Autonomous Agents
@@ -10,16 +10,15 @@ links:
     url: https://github.com/microsoft/RD-Agent
 ---
 
-🔬 **My role: Core Founding Member & Primary Coder**
+🔬 **Founding team member and lead developer**
 
-[![Stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=social)](https://github.com/microsoft/RD-Agent) · `Microsoft Build 2025 Keynote` · `MLEBench leader`
+[![Stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=social)](https://github.com/microsoft/RD-Agent) · `Microsoft Build 2025 keynote`
 
-I helped build RD-Agent to automate the full R&D loop for data-driven AI, from idea generation and experiment execution to result analysis and iterative improvement.
+I helped start RD-Agent and led its early implementation. The agent proposes research ideas, runs experiments and analyzes the results to choose what to try next. We applied this workflow to data science and finance.
 
-**Why it stands out:**
-- 🌟 One of my most representative open-source projects
-- 🎤 Featured in **Microsoft Build 2025 Global Keynote**
-- 🥇 Publicly highlighted as a leading machine learning engineering agent on **MLE-bench**
-- 📄 Supported two first-author RD-Agent papers in which I served as the primary coder
+**Research and release**
+
+- I shared first authorship on two papers from this work, [RD2Bench](https://openreview.net/forum?id=QIY7LtSeOM) and [Collaborative Evolving Strategy for Automatic Data-Centric Development](https://arxiv.org/abs/2407.18690).
+- RD-Agent ranked first on MLE-bench at the time of release and appeared in the Microsoft Build 2025 keynote. The repository passed 15,100 stars by December 2026.
 
 <!--more-->

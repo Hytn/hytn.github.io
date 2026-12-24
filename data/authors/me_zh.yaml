@@ -14,7 +14,11 @@ status:
   icon: "🤖"
 role: 助理研究员 · LLM 后训练 / AI4AI
 bio: |
-  我目前在上海交通大学人工智能学院担任助理研究员，在 [RethinkLab](https://thinklab.sjtu.edu.cn/index.html) 与 [严骏驰](https://thinklab.sjtu.edu.cn/index.html) 教授合作开展研究。我关注如何构建能够自动完成科研、工程与开发等长期复杂任务的人工智能系统，当前主要聚焦面向自主智能体的大模型后训练、智能体记忆与持续学习，以及 AI4Research / AI4AI。在加入上海交大之前，我于复旦大学获得数据科学博士学位（导师：[周向东](https://scholar.google.com/citations?user=QUrLihYAAAAJ&hl=en) 教授），并在清华大学 [THUNLP](https://nlp.csai.tsinghua.edu.cn/) 与 [刘知远](https://nlp.csai.tsinghua.edu.cn/~lzy/) 教授、[孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/) 教授合作开展博士后研究。我也曾在微软亚洲研究院[机器学习组](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/?lang=zh-cn)担任科研实习生，导师为 [杨骁](https://github.com/you-n-g)；在清华大学[交叉信息研究院](https://iiis.tsinghua.edu.cn/)与[于洋](https://scholar.google.com/citations?user=JfA0a04AAAAJ&hl=en)教授合作研究。
+  我是上海交通大学人工智能学院助理研究员，在 [RethinkLab](https://thinklab.sjtu.edu.cn/index.html) 与[严骏驰](https://thinklab.sjtu.edu.cn/index.html)教授合作研究自主智能体。我关注智能体如何在长程科研与工程任务中学会使用工具、记住有效经验，并根据实验结果调整计划。
+
+  我担任记忆张量（MemTensor）技术顾问，负责 [MemT-1.0](/zh/projects/memt-1.0/) 的强化学习工作。此前在面壁智能（OpenBMB），我负责 [MiniCPM5](/zh/projects/minicpm5/) 的智能体能力建设，主导了 [AgentCPM-Explore](/zh/projects/agentcpm-explore/) 的研发与发布。
+
+  我在清华大学 [THUNLP](https://nlp.csai.tsinghua.edu.cn/) 完成博士后研究，合作导师为[刘知远](https://nlp.csai.tsinghua.edu.cn/~lzy/)教授和[孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/)教授。我在复旦大学获得数据科学博士学位，导师为[周向东](https://scholar.google.com/citations?user=QUrLihYAAAAJ&hl=en)教授。
 
 affiliations:
   - name: 上海交通大学
@@ -46,7 +50,7 @@ education:
     start: 2018-09-01
     end: 2024-06-30
     summary: |
-      计算机科学技术学院。导师：周向东教授。我主要研究自然语言处理、数据挖掘与信息抽取，获得过复旦大学优秀学生、优秀毕业生、学业优秀奖学金等荣誉。
+      计算机科学技术学院数据库与海量信息处理实验室，导师为周向东教授。我主要研究自然语言处理、数据挖掘与信息抽取，获得过复旦大学优秀学生、优秀毕业生、学业优秀奖学金等荣誉。
   - degree: 工学学士（EE）
     institution: 大连理工大学
     icon: brands/dut
@@ -61,21 +65,34 @@ experience:
     icon: brands/sjtu
     start: 2026-05-01
     summary: |
-      人工智能学院，[RethinkLab](https://thinklab.sjtu.edu.cn/index.html)。我与 [严骏驰](https://thinklab.sjtu.edu.cn/index.html) 教授合作，研究自主智能体、大模型后训练与 AI4Research；主持国家自然科学基金青年科学基金项目（C 类）。
+      人工智能学院 [RethinkLab](https://thinklab.sjtu.edu.cn/index.html)。我与[严骏驰](https://thinklab.sjtu.edu.cn/index.html)教授合作研究大模型后训练、自主智能体与科研智能。主持国家自然科学基金青年科学基金项目（C 类），担任新一代人工智能国家科技重大专项课题负责人、国家重点研发计划子课题负责人。
+  - role: 技术顾问
+    org: 记忆张量（MemTensor）
+    icon: hero/cpu-chip
+    start: 2026-09-01
+    summary: |
+      研究记忆原生基座模型、智能体记忆与持续学习。我负责 [MemT-1.0 Nano 和 Flash](/zh/projects/memt-1.0/) 的强化学习工作，两个模型开源首周合计下载超过 10 万次。
   - role: 博士后研究员
     org: 清华大学
     icon: brands/tsinghua
     start: 2024-07-01
     end: 2026-04-30
     summary: |
-      计算机科学与技术系，[THUNLP](https://nlp.csai.tsinghua.edu.cn/)。我与 [刘知远](https://nlp.csai.tsinghua.edu.cn/~lzy/) 教授、[孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/) 教授合作，研究自主智能体、大语言模型与智能体工具强化学习。荣誉：清华大学“水木学者”计划、中国博士后科学基金面上资助、国家资助博士后研究人员计划 C 档。
+      计算机科学与技术系 [THUNLP](https://nlp.csai.tsinghua.edu.cn/)。与[刘知远](https://nlp.csai.tsinghua.edu.cn/~lzy/)教授、[孙茂松](https://nlp.csai.tsinghua.edu.cn/staff/sms/)教授合作，研究如何通过强化学习让智能体学会选择和使用工具。入选清华大学“水木学者”计划。
+  - role: 智能体能力负责人
+    org: 面壁智能（OpenBMB）
+    icon: hero/command-line
+    start: 2024-07-01
+    end: 2026-04-30
+    summary: |
+      负责 [MiniCPM5](/zh/projects/minicpm5/)（1B 和 2B）的工具调用、多轮交互、强化学习与评测。主导 MiniCPM4-MCP、AgentCPM-Explore 和 [AgentRL](/zh/projects/agentrl/) 的研发与发布，负责 AgentCPM-GUI 训练数据构建。
   - role: 科研实习生
     org: 微软亚洲研究院
     icon: brands/msra
     start: 2023-11-01
     end: 2024-06-30
     summary: |
-      [Machine Learning Research Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/?lang=zh-cn)。我与 [杨骁](https://github.com/you-n-g)、Jiang Bian 合作研究自主智能体与大语言模型，并作为初创核心骨干参与 RD-Agent（登上微软 Build 2025 Keynote）。荣誉：微软“明日之星”。
+      在机器学习组与[杨骁](https://github.com/you-n-g)、边江合作研究科研智能体。作为 [RD-Agent](/zh/projects/rd-agent/) 创始团队成员和主要开发者，我参与构建了能提出研究方案并运行实验的智能体。项目在微软 Build 2025 主题演讲中亮相。
   - role: 科研实习生
     org: 清华大学（交叉信息研究院）
     icon: brands/tsinghua
@@ -114,17 +131,17 @@ awards:
   - title: 国家自然科学基金青年科学基金项目 C 类（主持）
     awarder: 国家自然科学基金委员会
     date: "2026-09-01"
-    summary: "《进度感知引导的智能体高效决策研究》，资助金额为 30 万元。"
+    summary: "《进度感知引导的智能体高效决策研究》，项目周期为 2027 至 2029 年。"
     icon: hero/banknotes
   - title: 国家资助博士后研究人员计划 C 档（主持）
     awarder: 人力资源和社会保障部
     date: "2025-01-01"
-    summary: "我主持面向跨领域任务的大模型智能体工具学习方法研究，资助金额为 24 万元。"
+    summary: "《面向跨领域任务的大语言模型智能体工具学习方法研究》，2026 年 4 月结题。"
     icon: hero/banknotes
   - title: 中国博士后科学基金面上资助（主持）
     awarder: 中国博士后科学基金会
     date: "2024-11-01"
-    summary: "批准号 2024M761689。我主持面向大模型智能体复杂问题求解的知识增强工具学习研究，资助金额为 8 万元。"
+    summary: "《基于领域知识与工具学习的大语言模型智能体垂域复杂问题求解方法》，批准号 2024M761689，2026 年 4 月结题。"
     icon: hero/banknotes
   - title: 清华大学“水木学者”计划
     awarder: 清华大学

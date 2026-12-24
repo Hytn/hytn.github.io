@@ -1,19 +1,32 @@
 ---
 title: 'MemT-1.0: Towards Memory-Native Evolution'
 authors:
-  - MemTensor Team
-  - et al.
+  - Zhiyu Li
+  - Zeyu Zhang
+  - Linyun Liu
+  - Yiwei Bu
+  - Chenyang Xi
+  - …
+  - me
+  - Wentao Zhang
+  - Xuanhe Zhou
+  - Rita Zhang
+  - Junchi Yan
+  - Feiyu Xiong
 date: '2026-10-19T00:00:00Z'
 publishDate: '2026-10-19T00:00:00Z'
 publication_types: ['article']
-publication: '*ArXiv Preprint 2026*'
-publication_short: '*ArXiv 2026*'
-abstract: 'MemT-1.0 is a family of memory-native foundation models (Nano 36B-A3B and Flash 288B-A17B) that build memory into the model computation rather than relying on external retrieval: a dynamic local memory and a trainable hyper-memory consolidate past interactions into a fixed-size persistent memory state. At a 128K history length, Nano achieves about 1.86x end-to-end inference speedup and a 66x reduction in persistent storage compared with a full-context KV cache. Haotian Chen led the reinforcement-learning stage of the models.'
-summary: 'ArXiv 2026. Team contribution (led the RL stage). 100K+ downloads within one week of release.'
+publication: '*arXiv preprint, 2026*'
+publication_short: '*arXiv 2026*'
+abstract: 'MemT-1.0 combines dynamic local memory with trainable hyper-memory to carry information across sessions. At a history length of 128K tokens, the Nano model achieved a 1.86× end-to-end speedup and used about 1/66 of the persistent storage of a full-context KV cache. I led the reinforcement learning team.'
+summary: 'I led reinforcement learning for MemT-1.0 Nano and Flash. The models passed 100,000 downloads in their first week.'
 tags:
   - Agent Memory
   - Foundation Models
 featured: true
+hugoblox:
+  ids:
+    doi: 10.48550/arXiv.2610.26825
 links:
   - type: pdf
     url: https://arxiv.org/abs/2610.26825

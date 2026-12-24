@@ -1,7 +1,7 @@
 ---
 title: "AgentRL"
 date: 2026-01-01
-summary: "Project Lead — fully asynchronous agent RL training infrastructure for the AgentCPM model family: 100+ tools, 20+ benchmarks, full-cycle visualization"
+summary: "Project lead · Asynchronous training and inference for AgentCPM. The sandbox and evaluation platform support 100+ tools and 20+ benchmarks."
 tags:
   - Reinforcement Learning
   - Infrastructure
@@ -10,17 +10,16 @@ links:
     url: https://github.com/OpenBMB/AgentCPM
 ---
 
-🏆 **Role: Project Lead**
+🏆 **Project lead**
 
-`100+ Tools` · `20+ Benchmarks` · `Full-cycle Visualization`
+`100+ tools` · `20+ benchmarks` · `Live visualization`
 
-A fully asynchronous training infrastructure for large-scale agent reinforcement learning supporting the AgentCPM model family.
+I led development of [AgentRL](https://github.com/OpenBMB/AgentCPM/tree/main/AgentCPM-Explore/AgentRL), the reinforcement learning framework behind AgentCPM. Different tasks can take very different numbers of turns. AgentRL lets each worker save completed interactions to a database while the trainer reads them continuously and updates the policy.
 
-**Key Features:**
-- 🔧 100+ hot-pluggable tools with unified sandbox management
-- 📊 20+ benchmark one-click evaluation platform
-- 🖥️ Full-cycle visualization and interactive platform
-- ⚡ Database-centric architecture decoupling inference from training
-- 🚀 Significantly outperforms Verl in GPU utilization and training speed
+**Training and evaluation**
+
+- Workers sample multiple tasks in parallel and store complete trajectories, including tool calls and responses.
+- The accompanying sandbox manages more than 100 tools through the Model Context Protocol (MCP).
+- The evaluation platform runs more than 20 benchmarks. Live logs let researchers inspect individual decisions during a run.
 
 <!--more-->

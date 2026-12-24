@@ -1,7 +1,7 @@
 ---
 title: "RD-Agent"
 date: 2026-03-30
-summary: "核心创始成员 & 主要开发者 — 面向数据科学与金融场景的自动化研发智能体；15,100+ 星标，登上 Microsoft Build 2025 Keynote"
+summary: "创始团队成员、主要开发者 · RD-Agent 自动完成数据科学与金融领域的研发实验，曾在 Microsoft Build 2025 主题演讲中亮相。"
 tags:
   - AI4Research
   - Autonomous Agents
@@ -10,16 +10,15 @@ links:
     url: https://github.com/microsoft/RD-Agent
 ---
 
-🔬 **我的角色：核心创始成员 & 主要开发者**
+🔬 **创始团队成员、主要开发者**
 
-[![Stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=social)](https://github.com/microsoft/RD-Agent) · `Microsoft Build 2025 Keynote` · `MLEBench 领先结果`
+[![Stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=social)](https://github.com/microsoft/RD-Agent) · `Microsoft Build 2025 主题演讲`
 
-我参与打造了 RD-Agent，希望把数据驱动 AI 的研发闭环自动化下来，覆盖从想法生成、实验执行到结果分析和迭代优化的全过程。
+我从项目启动时就参与了 RD-Agent 的研发，担任主要开发者。智能体提出研究想法，运行实验，分析结果，再据此选择下一步实验。我们将这一流程用于数据科学和金融研究。
 
-**为什么它最具代表性：**
-- 🌟 这是我最重要的开源项目之一
-- 🎤 登上 **Microsoft Build 2025 全球 Keynote**
-- 🥇 在 **MLE-bench** 上被公开展示为领先的机器学习工程智能体之一
-- 📄 支撑了两篇 RD-Agent 一作论文，我在其中担任主要开发者
+**研究与发布**
+
+- 我以共同第一作者身份完成了两篇相关论文，分别是 [RD2Bench](https://openreview.net/forum?id=QIY7LtSeOM) 和 [Collaborative Evolving Strategy for Automatic Data-Centric Development](https://arxiv.org/abs/2407.18690)。
+- RD-Agent 在发布时位列 MLE-bench 榜首，并在 Microsoft Build 2025 主题演讲中亮相。截至 2026 年 12 月，项目仓库获得了 15,100 多个星标。
 
 <!--more-->

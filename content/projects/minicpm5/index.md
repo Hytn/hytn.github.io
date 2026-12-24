@@ -2,7 +2,7 @@
 title: "MiniCPM5 (1B / 2B)"
 # Date is used only for ordering in the project grid (dates are hidden); adjust to the actual release month if desired.
 date: 2026-07-01
-summary: "Agent Capability Lead — open-source on-device LLMs (1B / 2B) whose agentic capabilities I built end to end; 6.9M+ downloads"
+summary: "Agent capability lead · I led tool use, multi-turn training and evaluation for the 1B and 2B models, which passed 10M combined Hugging Face downloads."
 tags:
   - Foundation Models
   - Autonomous Agents
@@ -13,15 +13,15 @@ links:
     url: https://github.com/OpenBMB/MiniCPM
 ---
 
-🏆 **My role: Agent Capability Lead**
+🏆 **Agent capability lead**
 
-[![Stars](https://img.shields.io/github/stars/OpenBMB/MiniCPM?style=social)](https://github.com/OpenBMB/MiniCPM) · `6.9M+ Downloads`
+[![Stars](https://img.shields.io/github/stars/OpenBMB/MiniCPM?style=social)](https://github.com/OpenBMB/MiniCPM) · OpenBMB/MiniCPM
 
-MiniCPM5 is an open-source LLM series built for on-device, local, and resource-constrained deployment, with a native 128K context and out-of-the-box support in mainstream inference engines. I led the end-to-end construction of its agentic capabilities: tool-calling and multi-turn interaction data, agentic reinforcement learning, and the evaluation suite.
+MiniCPM5 is a family of open-source models for devices with limited computing resources. Both models support a native 128K context window. I led work on agent capabilities, from building tool-calling and multi-turn datasets to reinforcement learning and evaluation.
 
-**Key results:**
-- 🥇 The 2B model leads its size class on agentic benchmarks such as BFCL v4, τ²-Bench, SWE-bench Verified, and GAIA, and its overall average surpasses the larger Qwen3.5-4B
-- 📦 MiniCPM5-1B and MiniCPM5-2B (including GGUF / MLX variants) have each reached about 3.45M cumulative downloads on Hugging Face — over 6.9M in total
-- 🔌 Ships with an OpenAI-compatible tool-calling parser and Agent Skills for coding agents
+**Evaluation and adoption**
+
+- We evaluated the 2B model on BFCL v4, τ²-Bench, SWE-bench Verified and GAIA to test how it uses tools, interacts with users and solves coding and research tasks.
+- By December 23, 2026, the two models had passed **10 million cumulative downloads on Hugging Face**, including GGUF and MLX releases. The 1B family passed 4 million and the [2B family](https://huggingface.co/openbmb/MiniCPM5-2B) passed 7 million.
 
 <!--more-->

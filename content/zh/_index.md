@@ -1,7 +1,7 @@
 ---
 title: ''
 summary: ''
-date: 2024-10-24
+date: 2026-12-23
 type: landing
 
 design:
@@ -37,21 +37,21 @@ sections:
       title: '🔬 研究方向'
       subtitle: ''
       text: |-
-        我关注如何构建能够自动完成科研、工程与开发等长期复杂任务的人工智能系统。我的一个核心目标，是让数据驱动的科学研究变得更高效、更可靠，也更具生产力。围绕这一目标，我目前主要聚焦四个彼此关联的方向：
+        🧪 **科研智能**　我研究如何让智能体检索文献、提出假设、设计实验并分析结果。在 [RD-Agent](/zh/projects/rd-agent/) 中，智能体根据上一轮实验结果决定下一步验证什么。
 
-        🧪 **AI4Research / AI4AI** —— 我构建能够进行文献检索、实验设计、数据分析、假设生成与验证的 AI 科研助手，并研究如何用 AI 系统改进 AI 自身的研发过程。
+        🤖 **自主智能体**　我研究智能体如何拆解长程任务、选择工具，以及在工具返回意外结果时调整计划。[AgentCPM-Explore](/zh/projects/agentcpm-explore/) 将这些能力带到了 4B 规模的模型上。
 
-        🤖 **自主智能体与大模型后训练** —— 我研究具备环境感知、记忆、规划与工具调用能力的智能体模型与系统，并通过智能体强化学习对端侧小模型（1B–8B）进行后训练，让小模型完成以往只有闭源前沿模型才能完成的长程任务。
+        🧠 **智能体记忆**　完成任务后，智能体应该记住什么？我在 [AtomMem](/zh/publications/emnlp2026-atommem/) 中研究记忆的动态更新，在 [MemT-1.0](/zh/projects/memt-1.0/) 中探索如何跨会话积累和复用经验。
 
-        🧠 **智能体记忆与持续学习** —— 我研究记忆原生基座模型与可学习的动态记忆操作，让智能体能够沉淀经验、跨任务复用并持续学习与演化。
-
-        🏗️ **基础模型** —— 我探索通用模型的训练与适配，包括语言理解与生成、知识表征、多模态融合以及下游泛化。
+        🏗️ **大模型后训练**　我研究面向长程交互的强化学习方法与[训练基础设施](/zh/projects/agentrl/)，并在 [MiniCPM5](/zh/projects/minicpm5/) 中训练端侧小模型使用工具、完成多轮交互任务。
     design:
       columns: '1'
   - block: collection
     id: papers
     content:
       title: '📄 代表性论文'
+      text: |-
+        近期录用　[CLEAR](/zh/publications/aaai2027-clear/) 获 **AAAI 2027** 录用，[Inducing Process Supervision from Outcome-Only Reinforcement Learning](/zh/publications/iclr2027-tips/) 获 **ICLR 2027** 录用。
       count: 6
       filters:
         folders:
@@ -60,6 +60,10 @@ sections:
     design:
       view: article-grid
       columns: 2
+      fill_image: false
+      show_date: false
+      show_read_time: false
+      show_read_more: false
   - block: collection
     content:
       title: '📚 全部论文'
@@ -76,7 +80,7 @@ sections:
     content:
       title: '💻 开源项目'
       text: |-
-        我的开源工作围绕 **LLM 驱动的智能体** 形成了较完整的生态链：**数据**（AgentCPM-GUI）→ **算法**（AgentRL, AgentCPM-Explore, MiniCPM4-MCP, MiniCPM5）→ **记忆**（MemT-1.0, AtomMem）→ **执行**（RD-Agent）→ **评测**（ToLeaP）。这些项目累计获得 **4 万+ GitHub 星标** 与 **700 万+ 模型下载**。
+        我主导了 AgentRL、AgentCPM-Explore、MiniCPM4-MCP 和 RD-Agent 的研发，并负责 **MiniCPM5** 的智能体能力建设。截至 2026 年 12 月，MiniCPM5 的 1B 和 2B 系列在 Hugging Face 上累计下载超过 **1,000 万次**。我还负责 **MemT-1.0** 的强化学习工作，Nano 和 Flash 两款模型开源首周合计下载超过 **10 万次**。[其他贡献](/zh/projects/#applications)
       count: 0
       filters:
         folders:
@@ -84,27 +88,35 @@ sections:
     design:
       view: article-grid
       columns: 3
+      fill_image: false
       show_date: false
       show_read_time: false
   - block: markdown
     id: service
     content:
-      title: '🎓 学术服务'
+      title: '🎓 教学与学术服务'
       subtitle: ''
       text: |-
-        🧑‍🏫 **学生指导** —— 我共同指导本科生、硕士生和博士生开展 LLM 智能体与大模型后训练研究。
+        **学生指导**　我在大模型智能体方向联合指导 7 名本科生和 6 名博士生，在数据挖掘方向指导 5 名硕士生。
 
-        🧭 **领域主席** —— ACL（Area Chair）。
+        **领域主席**　ACL、ACM MM 2027。
 
-        📝 **会议审稿** —— 我长期为 NeurIPS、ICLR、EMNLP、KDD、WWW、COLING 等会议审稿。
+        **学术审稿**　会议包括 NeurIPS、ICLR、EMNLP、KDD、WWW 和 COLING，期刊包括 IEEE TKDE、Pattern Recognition、Science China 和 AI Open。
 
-        📰 **期刊审稿** —— 我也为 TKDE、Science China、AI Open 等期刊审稿。
+        **学术兼职**　中国计算机学会（CCF）理论计算机科学专业委员会委员。
 
-        🏛️ **学术兼职** —— 中国计算机学会（CCF）理论计算机科学专业委员会委员。
+        **教学改革**　2026 年，《人工智能系列课程的系统化国产算力引入与生态培育》入选上海交通大学校级重点教改项目。
 
-        🎤 **邀请报告** —— 《面向长程复杂任务的端侧智能体后训练方法》（RLChina 2026）、《迈向智能体 2.0 时代》（SMP 2026）、“Autonomous Agents and Tool Learning with LLMs”（RLChina 2025）、“LLM-Driven Autonomous Agents”（Huawei OpenHarmony AI Agent TSG）。
+        **邀请报告**
 
-        💰 **主持科研项目** —— 我主持国家自然科学基金青年科学基金项目（C 类）、中国博士后科学基金面上资助与国家资助博士后研究人员计划 C 档项目。
+        - 《大语言模型智能体的挑战与机遇》 · 上海交大与华为 ICT 跨界技术 Meetup，通信领域智能体系统专题研讨会
+        - 《面向长程复杂任务的智能体强化学习方法》 · RLChina 2026
+        - 《面向长难任务的端侧智能体后训练方法》 · SMP 2026 全国社会媒体处理大会
+        - 《智能体高效后训练方法》 · 华为智能汽车解决方案专家大讲堂
+        - 《大模型自主智能体与工具学习》 · RLChina 2025
+        - 《大模型驱动的自主智能体》 · 华为 OpenHarmony AI Agent TSG 会议
+
+        **科研项目**　我主持国家自然科学基金青年科学基金项目（C 类），担任新一代人工智能国家科技重大专项课题负责人、国家重点研发计划子课题负责人。[查看科研项目与荣誉](/zh/experience/#funding)
     design:
       columns: '1'
   - block: markdown
@@ -115,13 +127,13 @@ sections:
       text: |-
         欢迎就研究问题、合作想法或开源项目与我联系。
 
-        ✉️ **邮箱：** [haotian.chen@163.com](mailto:haotian.chen@163.com) / [ht1ian.chen@gmail.com](mailto:ht1ian.chen@gmail.com)
+        ✉️ **邮箱**　[haotian.chen@163.com](mailto:haotian.chen@163.com) / [ht1ian.chen@gmail.com](mailto:ht1ian.chen@gmail.com)
 
-        🐙 **GitHub：** [github.com/Hytn](https://github.com/Hytn)
+        🐙 **GitHub**　[github.com/Hytn](https://github.com/Hytn)
 
-        ✖️ **X：** [@HytnChen](https://x.com/HytnChen)
+        ✖️ **X**　[@HytnChen](https://x.com/HytnChen)
 
-        🎓 **Google Scholar：** [scholar profile](https://scholar.google.com/citations?user=nwU3FhUAAAAJ&hl=zh-CN)
+        🎓 **学术档案**　[Google Scholar](https://scholar.google.com/citations?user=nwU3FhUAAAAJ&hl=zh-CN) · [ORCID](https://orcid.org/0009-0008-5035-8672) · [OpenReview](https://openreview.net/profile?id=~Haotian_Chen1) · [ACL Anthology](https://aclanthology.org/people/haotian-chen/)
     design:
       columns: '1'
 ---

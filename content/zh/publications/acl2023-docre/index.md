@@ -7,10 +7,10 @@ authors:
 date: '2023-07-01T00:00:00Z'
 publishDate: '2023-07-01T00:00:00Z'
 publication_types: ['paper-conference']
-publication: In *Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL 2023)*
-publication_short: In *ACL 2023*
-abstract: 'We take the first step toward understanding model decision rules in DocRE. Through annotations and RE-specific attacks, we reveal that SOTA models exhibit different decision rules from humans, severely damaging robustness. We introduce MAP to evaluate understanding and reasoning capabilities.'
-summary: '**CCF-A**. Benchmarking language understanding models for document-level relation extraction.'
+publication: '*Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL 2023)*'
+publication_short: '*ACL 2023*'
+abstract: '我们比较关系抽取模型与人类读者判断实体关系时所用的依据。通过有针对性地修改文档，可以观察模型何时虽然答对了问题，却依赖了与人类不同的线索。'
+summary: 'ACL 2023。评测文档级关系抽取模型的语言理解与推理能力。'
 tags:
   - Relation Extraction
   - NLP
@@ -20,7 +20,7 @@ hugoblox:
     doi: 10.18653/v1/2023.acl-long.354
 links:
   - type: pdf
-    url: https://aclanthology.org/2023.acl-long.354/
+    url: https://aclanthology.org/2023.acl-long.354.pdf
   - type: code
     url: https://github.com/Hytn/DocRED-HWE
   - type: video

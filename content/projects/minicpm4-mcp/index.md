@@ -1,7 +1,7 @@
 ---
 title: "MiniCPM4-MCP"
 date: 2025-10-01
-summary: "Project Lead — edge-scale (8B) agent LLM mastering MCP tools; surpasses GPT-4o and Qwen3-8B; 5,500+ downloads"
+summary: "Project lead · An 8B on-device agent that learns to select and use MCP tools through demonstrations and interaction."
 tags:
   - Tool Learning
   - Autonomous Agents
@@ -10,15 +10,17 @@ links:
     url: https://github.com/OpenBMB/MiniCPM
 ---
 
-🏆 **Role: Project Lead**
+🏆 **Project lead**
 
-[![Stars](https://img.shields.io/github/stars/OpenBMB/MiniCPM?style=social)](https://github.com/OpenBMB/MiniCPM) · `5,500+ Downloads`
+[![Stars](https://img.shields.io/github/stars/OpenBMB/MiniCPM?style=social)](https://github.com/OpenBMB/MiniCPM) · OpenBMB/MiniCPM
 
-Developed plug-and-play MCP Server configuration environment with tool quality detection, enabling edge-scale (8B) LLM agents to explore, accumulate experience, and evolve.
+I led the development and release of MiniCPM4-MCP, an 8B model for on-device tool use. We built an environment where developers can connect Model Context Protocol (MCP) servers and check tool quality. The agent learns from demonstrations and from the results of its own tool calls.
 
-**Key Results:**
-- ✅ Surpasses GPT-4o and Qwen3-8B in MCP tool-use capabilities
-- 📦 5,500+ cumulative downloads, 2,000+ first-month downloads
-- 📖 30,000+ WeChat article views
+**Release and adoption**
+
+- MiniCPM4-MCP received over 2,000 downloads in its first month and over 5,500 in total by December 2026.
+- The shared MiniCPM repository passed 11,500 stars by December 2026. Articles about MiniCPM4-MCP drew over 30,000 reads on WeChat.
+
+[See the MCP demo](https://github.com/OpenBMB/MiniCPM/tree/main/demo/minicpm4/MCP)
 
 <!--more-->

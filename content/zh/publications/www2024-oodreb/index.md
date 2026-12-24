@@ -8,10 +8,10 @@ authors:
 date: '2024-05-01T00:00:00Z'
 publishDate: '2024-05-01T00:00:00Z'
 publication_types: ['paper-conference']
-publication: In *Proceedings of the ACM Web Conference (WWW 2024)*
-publication_short: In *WWW 2024*
-abstract: 'We serve as the first effort to study out-of-distribution (OOD) problems in RE by constructing OODREB and investigating SOTA RE methods in both i.i.d. and OOD settings. Our benchmark reveals that existing methods struggle, fail to learn causality, and are far from deployment in real-world applications.'
-summary: '**CCF-A**. Benchmarking OOD generalization methods for relation extraction.'
+publication: '*Proceedings of the ACM Web Conference (WWW 2024)*'
+publication_short: '*WWW 2024*'
+abstract: '当测试数据与训练数据分布不同时，模型还能准确识别文本中的实体关系吗？我们构建 OODREB 基准，分析训练数据和模型选择对分布外泛化能力的影响。'
+summary: 'WWW 2024。评测关系抽取模型的分布外泛化能力。'
 tags:
   - Relation Extraction
   - OOD Generalization

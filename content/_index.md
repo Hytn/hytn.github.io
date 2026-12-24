@@ -1,7 +1,7 @@
 ---
 title: ''
 summary: ''
-date: 2024-10-24
+date: 2026-12-23
 type: landing
 
 design:
@@ -37,21 +37,21 @@ sections:
       title: '🔬 Research'
       subtitle: ''
       text: |-
-        I study how to build AI systems that can automate long-horizon work in research, engineering, and development. A central goal of my work is to make data-driven scientific research more scalable, reliable, and productive. I currently focus on four closely connected directions:
+        🧪 **AI for research** — I build agents that search the literature, propose hypotheses, run experiments and interpret results. In [RD-Agent](/projects/rd-agent/), each result helps the agent decide which experiment to run next.
 
-        🧪 **AI4Research / AI4AI** — I build AI research assistants for literature retrieval, experiment design, data analysis, and hypothesis generation and verification, and study how AI systems can improve the way AI itself is developed.
+        🤖 **Autonomous agents** — I study how agents break down long tasks, choose tools and change course when a tool returns unexpected results. [AgentCPM-Explore](/projects/agentcpm-explore/) brings this approach to a 4B model.
 
-        🤖 **Autonomous Agents & LLM Post-Training** — I develop agent models and systems with environment perception, memory, planning, and tool-use capabilities, and post-train on-device LLMs (1B–8B) with agentic reinforcement learning so that small models solve long-horizon tasks that previously required closed-source frontier models.
+        🧠 **Agent memory** — What should an agent remember after finishing a task? I study how to update memory in [AtomMem](/publications/emnlp2026-atommem/) and how to carry experience across sessions in [MemT-1.0](/projects/memt-1.0/).
 
-        🧠 **Agent Memory & Continual Learning** — I work on memory-native foundation models and learnable dynamic memory operations that let agents accumulate experience, reuse it across tasks, and keep learning and evolving.
-
-        🏗️ **Foundation Models** — I explore how to train and adapt general-purpose models for language understanding, knowledge representation, multimodal fusion, and downstream generalization.
+        🏗️ **LLM post-training** — I develop reinforcement learning methods and [training infrastructure](/projects/agentrl/) for long interactions. My work on [MiniCPM5](/projects/minicpm5/) focuses on teaching small, on-device models to use tools and handle multi-turn tasks.
     design:
       columns: '1'
   - block: collection
     id: papers
     content:
       title: 📄 Featured Publications
+      text: |-
+        Recently accepted — [CLEAR](/publications/aaai2027-clear/) at **AAAI 2027** and [Inducing Process Supervision from Outcome-Only Reinforcement Learning](/publications/iclr2027-tips/) at **ICLR 2027**.
       count: 6
       filters:
         folders:
@@ -60,6 +60,10 @@ sections:
     design:
       view: article-grid
       columns: 2
+      fill_image: false
+      show_date: false
+      show_read_time: false
+      show_read_more: false
   - block: collection
     content:
       title: 📚 All Publications
@@ -76,7 +80,7 @@ sections:
     content:
       title: 💻 Open-Source Projects
       text: |-
-        All my open-source contributions revolve around the central theme of **LLM-powered agents**, forming a cohesive ecosystem: **Data** (AgentCPM-GUI) → **Algorithm** (AgentRL, AgentCPM-Explore, MiniCPM4-MCP, MiniCPM5) → **Memory** (MemT-1.0, AtomMem) → **Execution** (RD-Agent) → **Evaluation** (ToLeaP). Together these projects have gathered **40K+ GitHub stars** and **7M+ model downloads**.
+        I led development of AgentRL, AgentCPM-Explore, MiniCPM4-MCP and RD-Agent. My work on **MiniCPM5** focused on agent capabilities. The 1B and 2B models passed **10 million combined Hugging Face downloads** by December 2026. At MemTensor, I led reinforcement learning for **MemT-1.0** Nano and Flash, which together passed **100,000 downloads in their first week**. [Other contributions](/projects/#applications)
       count: 0
       filters:
         folders:
@@ -84,27 +88,35 @@ sections:
     design:
       view: article-grid
       columns: 3
+      fill_image: false
       show_date: false
       show_read_time: false
   - block: markdown
     id: service
     content:
-      title: '🎓 Academic Service'
+      title: '🎓 Teaching & Academic Service'
       subtitle: ''
       text: |-
-        🧑‍🏫 **Student Supervision** — I co-supervise undergraduate, master's, and PhD students on LLM agents and LLM post-training.
+        **Mentoring** — I have co-supervised 7 undergraduates and 6 PhD students working on LLM agents, and supervised 5 master’s students in data mining.
 
-        🧭 **Area Chair** — ACL.
+        **Area Chair** — ACL and ACM Multimedia 2027.
 
-        📝 **Conference Reviewing** — I regularly review for venues including NeurIPS, ICLR, EMNLP, KDD, WWW, and COLING.
+        **Reviewing** — I review for NeurIPS, ICLR, EMNLP, KDD, WWW and COLING, and for journals including IEEE TKDE, Pattern Recognition, Science China and AI Open.
 
-        📰 **Journal Reviewing** — I have also reviewed for journals such as TKDE, Science China, and AI Open.
+        **Professional service** — I am a member of the CCF Technical Committee on Theoretical Computer Science.
 
-        🏛️ **Membership** — Member of the CCF Technical Committee on Theoretical Computer Science (China Computer Federation).
+        **Teaching** — In 2026, SJTU selected our project on integrating domestic computing platforms into AI courses as a university-level key teaching reform project.
 
-        🎤 **Invited Talks** — *Post-Training Methods for On-Device Agents on Long-Horizon Complex Tasks* (RLChina 2026), *Towards the Era of Agent 2.0* (SMP 2026), *Autonomous Agents and Tool Learning with LLMs* (RLChina 2025), and *LLM-Driven Autonomous Agents* (Huawei OpenHarmony AI Agent TSG).
+        **Invited talks**
 
-        💰 **Research Grants** — I serve as PI of an NSFC Young Scientists Fund (Category C) project, the China Postdoctoral Science Foundation General Grant, and the National Postdoctoral Researcher Program Category C.
+        - *Challenges and Opportunities of LLM-based Agents* — SJTU and Huawei ICT symposium on telecommunications agents
+        - *Reinforcement Learning Methods for Agents on Long-Horizon Complex Tasks* — RLChina 2026
+        - *Post-Training Methods for On-Device Agents on Long-Horizon, Challenging Tasks* — SMP 2026
+        - *Efficient Post-Training Methods for Agents* — Huawei Intelligent Automotive Solution Expert Lecture Series
+        - *Autonomous Agents and Tool Learning with Large Language Models* — RLChina 2025
+        - *LLM-Driven Autonomous Agents* — Huawei OpenHarmony AI Agent TSG
+
+        **Research funding** — I lead an NSFC Young Scientists Fund project (Category C), a sub-project under the National Science and Technology Major Project on New-Generation AI, and a sub-task under the National Key R&D Program of China. [Research projects and awards](/experience/#funding)
     design:
       columns: '1'
   - block: markdown
@@ -115,13 +127,13 @@ sections:
       text: |-
         Feel free to reach out if you would like to discuss research ideas, collaborations, or open-source projects.
 
-        ✉️ **Email:** [haotian.chen@163.com](mailto:haotian.chen@163.com) / [ht1ian.chen@gmail.com](mailto:ht1ian.chen@gmail.com)
+        ✉️ **Email**　[haotian.chen@163.com](mailto:haotian.chen@163.com) / [ht1ian.chen@gmail.com](mailto:ht1ian.chen@gmail.com)
 
-        🐙 **GitHub:** [github.com/Hytn](https://github.com/Hytn)
+        🐙 **GitHub**　[github.com/Hytn](https://github.com/Hytn)
 
-        ✖️ **X:** [@HytnChen](https://x.com/HytnChen)
+        ✖️ **X**　[@HytnChen](https://x.com/HytnChen)
 
-        🎓 **Google Scholar:** [scholar profile](https://scholar.google.com/citations?user=nwU3FhUAAAAJ&hl=en)
+        🎓 **Academic profiles**　[Google Scholar](https://scholar.google.com/citations?user=nwU3FhUAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-5035-8672) · [OpenReview](https://openreview.net/profile?id=~Haotian_Chen1) · [ACL Anthology](https://aclanthology.org/people/haotian-chen/)
     design:
       columns: '1'
 ---
