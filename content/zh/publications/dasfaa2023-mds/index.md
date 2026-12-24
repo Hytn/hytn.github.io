@@ -7,6 +7,13 @@ authors:
   - Shuchang Yi
   - Bingsheng Chen
   - Xiangdong Zhou
+author_notes:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '通讯作者'
 date: '2023-05-01T00:00:00Z'
 publishDate: '2023-05-01T00:00:00Z'
 publication_types: ['paper-conference']

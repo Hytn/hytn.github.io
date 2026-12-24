@@ -14,8 +14,8 @@ authors:
   - Xin Cong
   - Yankai Lin
 author_notes:
-  - ''
-  - ''
+  - '同等贡献'
+  - '同等贡献'
   - ''
   - ''
   - ''

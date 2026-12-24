@@ -5,6 +5,11 @@ authors:
   - me
   - Yunzhong Lou
   - Xiangdong Zhou
+author_notes:
+  - ''
+  - ''
+  - ''
+  - 'Corresponding author'
 date: '2025-01-12T00:00:00Z'
 publishDate: '2025-01-12T00:00:00Z'
 publication_types: ['paper-conference']
