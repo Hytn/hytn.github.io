@@ -1,0 +1,9 @@
+{{/* One legend for both the homepage and paginated publication lists. */}}
+{{- $zh := eq site.Language.Lang "zh" -}}
+<div class="mt-10 container max-w-3xl w-full">
+  <p class="author-key">
+    <span><b aria-hidden="true">✉︎</b> {{ if $zh }}通讯作者{{ else }}Corresponding author{{ end }}</span>
+    <span><b aria-hidden="true">*</b> {{ if $zh }}同等贡献{{ else }}Equal contribution{{ end }}</span>
+    <span><b aria-hidden="true">‡</b> {{ if $zh }}指导教师{{ else }}Supervisor{{ end }}</span>
+  </p>
+  <div class="flex flex-col space-y-3">

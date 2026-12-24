@@ -11,6 +11,7 @@ author_notes:
   - ''
   - ''
   - 'Supervisor'
+  - 'Corresponding author'
 date: '2026-10-24T00:00:00Z'
 publishDate: '2026-10-24T00:00:00Z'
 publication_types: ['paper-conference']

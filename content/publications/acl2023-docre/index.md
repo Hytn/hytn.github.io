@@ -4,6 +4,10 @@ authors:
   - me
   - Bingsheng Chen
   - Xiangdong Zhou
+author_notes:
+  - ''
+  - ''
+  - 'Corresponding author'
 date: '2023-07-01T00:00:00Z'
 publishDate: '2023-07-01T00:00:00Z'
 publication_types: ['paper-conference']

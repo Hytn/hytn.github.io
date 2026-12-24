@@ -57,3 +57,55 @@ span.author-highlighted,
 a.author-highlighted {
   font-weight: 700 !important;
 }
+
+/* Keep Hugo Blox's localized labels and tooltips. Each role has its own
+   visible symbol, including on paper pages and touch screens. */
+.author-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.35rem;
+  margin-bottom: 1.5rem;
+  font-size: .9rem;
+}
+.author-key span { white-space: nowrap; }
+
+.author-notes:is([data-tooltip="Corresponding author"], [data-tooltip="通讯作者"]) {
+  --author-symbol: "✉︎";
+}
+.author-notes:is([data-tooltip="Equal contribution"], [data-tooltip="同等贡献"]) {
+  --author-symbol: "*";
+}
+.author-notes:is([data-tooltip="Supervisor"], [data-tooltip="指导教师"]) {
+  --author-symbol: "‡";
+}
+.author-notes::before {
+  content: var(--author-symbol);
+  font-weight: 700;
+}
+.author-notes:is([data-tooltip="Corresponding author"], [data-tooltip="通讯作者"],
+                 [data-tooltip="Equal contribution"], [data-tooltip="同等贡献"],
+                 [data-tooltip="Supervisor"], [data-tooltip="指导教师"]) > svg {
+  display: none;
+}
+
+/* Hugo renders the note as a sibling. Reserve its width on the name so
+   wrapping never separates an author from their symbol. */
+.li-cite-author > span:has(+ span > .author-notes),
+.group:has(+ span > .author-notes) {
+  padding-inline-end: 1.25em;
+  margin-inline-end: 0;
+}
+span:has(> .author-notes) {
+  width: 1.25em;
+  margin-inline-start: -1.25em;
+  text-align: center;
+}
+button.author-notes {
+  width: 100%;
+  line-height: 1;
+}
+.author-notes::before, .author-key b {
+  font-size: 1.24em;
+  line-height: 0;
+  vertical-align: .05em;
+}

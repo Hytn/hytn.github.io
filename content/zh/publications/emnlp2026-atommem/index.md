@@ -11,6 +11,7 @@ author_notes:
   - ''
   - ''
   - '指导教师'
+  - '通讯作者'
 date: '2026-10-24T00:00:00Z'
 publishDate: '2026-10-24T00:00:00Z'
 publication_types: ['paper-conference']
