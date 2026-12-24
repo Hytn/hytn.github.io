@@ -102,10 +102,19 @@ span:has(> .author-notes) {
 }
 button.author-notes {
   width: 100%;
-  line-height: 1;
+  height: 1.25em;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
 }
 .author-notes::before, .author-key b {
   font-size: 1.24em;
-  line-height: 0;
-  vertical-align: .05em;
+  line-height: 1;
+}
+
+/* A touch can fire mouseenter and click together, toggling the tooltip
+   off immediately. Keep the explanation visible on hover or focus. */
+button.author-notes:is(:hover, :focus) + div {
+  display: block !important;
+  opacity: 1 !important;
 }
