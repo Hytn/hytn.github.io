@@ -39,10 +39,6 @@ sections:
     content:
       title: 荣誉与奖项
       username: me_zh
-  - block: resume-skills
-    content:
-      title: 技能
-      username: me_zh
   - block: resume-languages
     content:
       title: 语言

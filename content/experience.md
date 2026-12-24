@@ -39,10 +39,6 @@ sections:
     content:
       title: Awards & Honors
       username: me
-  - block: resume-skills
-    content:
-      title: Skills
-      username: me
   - block: resume-languages
     content:
       title: Languages

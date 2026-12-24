@@ -55,7 +55,7 @@ education:
     start: 2014-09-01
     end: 2018-06-30
     summary: |
-      My undergraduate studies focused on underwater robotics, sensors, robot configurations, and mechanics, with research in image recognition. Advisors: Prof. Qianjin Yue and Prof. Mingfeng He. I ranked 1/74 in the program and graduated as a Liaoning Province Outstanding Graduate.
+      My undergraduate studies focused on underwater robotics, sensors, robot configurations, and mechanics, with research in image recognition. Advisors: Prof. Qianjin Yue and Prof. Mingfeng He.
 
 experience:
   - role: Research Assistant Professor
@@ -85,24 +85,6 @@ experience:
     end: 2023-04-30
     summary: |
       Institute for Interdisciplinary Information Sciences. I worked with Prof. [Yang Yu](https://scholar.google.com/citations?user=JfA0a04AAAAJ&hl=en) on LLM safety auditing and AI decision-bias analysis.
-
-skills:
-  - name: Research
-    items:
-      - label: Large Language Models
-        level: 5
-      - label: Autonomous Agents
-        level: 5
-      - label: Reinforcement Learning
-        level: 5
-  - name: Engineering
-    items:
-      - label: Python / PyTorch
-        level: 5
-      - label: Distributed Training
-        level: 4
-      - label: System Architecture
-        level: 4
 
 languages:
   - name: Chinese
@@ -142,9 +124,4 @@ awards:
     awarder: Fudan University
     date: "2024-06-01"
     summary: Multiple awards for academic excellence during my PhD studies.
-    icon: hero/trophy
-  - title: Provincial Outstanding Graduate, Ranked 1/74
-    awarder: Dalian University of Technology / Liaoning Province
-    date: "2018-06-01"
-    summary: I graduated ranked first out of 74 students in the program.
     icon: hero/trophy
