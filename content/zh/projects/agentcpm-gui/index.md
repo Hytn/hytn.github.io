@@ -1,7 +1,7 @@
 ---
 title: "AgentCPM-GUI"
 date: 2025-08-01
-summary: "训练数据负责人 — 基于多模态大模型的 GUI 智能体，支持手机和桌面；1,400+ 星标，登上 Hugging Face 热榜"
+summary: "训练数据负责人 · 根据屏幕截图操作手机应用的多模态智能体，模型与数据集发布首月合计下载超过 3,000 次。"
 tags:
   - GUI Agents
   - Multimodal
@@ -10,15 +10,16 @@ links:
     url: https://github.com/OpenBMB/AgentCPM-GUI
 ---
 
-📱 **角色：GUI 智能体训练数据建设负责人**
+📱 **GUI 智能体训练数据构造负责人**
 
-[![Stars](https://img.shields.io/github/stars/OpenBMB/AgentCPM-GUI?style=social)](https://github.com/OpenBMB/AgentCPM-GUI) · `Trending on HuggingFace`
+[![Stars](https://img.shields.io/github/stars/OpenBMB/AgentCPM-GUI?style=social)](https://github.com/OpenBMB/AgentCPM-GUI) · [EMNLP 2025 系统演示论文](https://aclanthology.org/2025.emnlp-demos.12/)
 
-基于多模态大语言模型的 GUI 智能体，具备视觉界面感知、任务理解与推理规划能力，可自主操控手机和桌面平台。
+我负责 AgentCPM-GUI 的训练数据构造。智能体根据截图理解当前界面，结合用户的任务选择操作，再查看操作后的屏幕，判断下一步该做什么。
 
-**项目影响：**
-- 📦 首月下载量 3,000+，登上 Hugging Face 热榜
-- 🐦 Twitter 曝光量 150,000+，YouTube 播放量 1,300+
-- 📖 微信文章阅读量 7,000+
+**开源与传播**
+
+- 模型和数据集发布首月合计下载超过 3,000 次，并曾登上 Hugging Face 趋势榜。
+- 截至 2026 年 12 月，AgentCPM-GUI 仓库获得了 1,400 多个星标和 130 多次复刻。
+- 相关内容在 X 上的浏览量超过 15 万次，微信文章阅读量超过 7,000 次，YouTube 视频播放量超过 1,300 次。
 
 <!--more-->

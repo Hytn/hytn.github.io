@@ -11,26 +11,41 @@ authors:
   - Xin Cong
   - me
   - Yankai Lin
-  - et al.
+  - Jie Xie
+  - Wei Zhou
+  - Wang Xu
+  - Yuanheng Zhang
+  - Zhou Su
+  - Zhongwu Zhai
+  - Xiaoming Liu
+  - Yudong Mei
+  - Jianming Xu
+  - Hongyan Tian
+  - Chongyi Wang
+  - Chi Chen
+  - Yuan Yao
   - Zhiyuan Liu
   - Maosong Sun
 author_notes:
   - 'Equal contribution'
   - 'Equal contribution'
-date: '2025-09-01T00:00:00Z'
-publishDate: '2025-09-01T00:00:00Z'
+date: '2025-11-04T00:00:00Z'
+publishDate: '2025-11-04T00:00:00Z'
 publication_types: ['paper-conference']
-publication: In *EMNLP 2025 Demo*
-publication_short: In *EMNLP 2025 Demo*
-abstract: 'We build a multimodal LLM-based GUI agent with visual interface perception, task understanding, and reasoning & planning for autonomous control of mobile and desktop platforms.'
-summary: 'EMNLP 2025 Demo. GUI agents with reinforcement fine-tuning. 1,400+ GitHub Stars.'
+publication: 'In *EMNLP 2025 System Demonstrations*'
+publication_short: 'In *EMNLP 2025 System Demonstrations*'
+abstract: 'AgentCPM-GUI learns to operate mobile applications from screenshots. It uses reinforcement fine-tuning to select actions over multiple steps. I led the construction of the training data.'
+summary: 'I led training data development for a mobile agent that learns to navigate apps from screenshots.'
 tags:
   - GUI Agents
   - Reinforcement Learning
 featured: true
+hugoblox:
+  ids:
+    doi: 10.18653/v1/2025.emnlp-demos.12
 links:
   - type: pdf
-    url: https://arxiv.org/abs/2506.01391
+    url: https://aclanthology.org/2025.emnlp-demos.12.pdf
   - type: code
     url: https://github.com/OpenBMB/AgentCPM-GUI
 ---

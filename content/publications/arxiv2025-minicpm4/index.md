@@ -2,18 +2,27 @@
 title: 'MiniCPM4: Ultra-Efficient LLMs on End Devices'
 authors:
   - MiniCPM Team
+  - Chaojun Xiao
+  - Yuxuan Li
+  - Xu Han
+  - Yuzhuo Bai
+  - Jie Cai
+  - me
   - et al.
-date: '2025-06-01T00:00:00Z'
-publishDate: '2025-06-01T00:00:00Z'
+date: '2025-06-09T00:00:00Z'
+publishDate: '2025-06-09T00:00:00Z'
 publication_types: ['article']
-publication: '*ArXiv Preprint 2025*'
-publication_short: '*ArXiv 2025*'
-abstract: 'MiniCPM4 is an ultra-efficient LLM designed for end devices, supporting multimodal inputs. Haotian Chen led the MCP agent capabilities of MiniCPM4.'
-summary: 'ArXiv 2025. Team contribution (led MCP agent capabilities). 10,700+ GitHub Stars.'
+publication: '*arXiv preprint, 2025*'
+publication_short: '*arXiv 2025*'
+abstract: 'MiniCPM4 is a family of compact language models for on-device inference. I led MiniCPM4-MCP, which trains the 8B model to choose and use tools exposed by Model Context Protocol servers.'
+summary: 'I led MiniCPM4-MCP, which gives an 8B on-device model access to tools through the Model Context Protocol.'
 tags:
   - Foundation Models
   - Tool Learning
 featured: true
+hugoblox:
+  ids:
+    doi: 10.48550/arXiv.2506.07900
 links:
   - type: pdf
     url: https://arxiv.org/abs/2506.07900

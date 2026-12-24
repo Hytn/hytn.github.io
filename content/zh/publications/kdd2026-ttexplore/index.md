@@ -20,19 +20,22 @@ author_notes:
   - ''
   - ''
   - ''
-  - 'Corresponding author'
-  - 'Corresponding author'
-date: '2026-08-01T00:00:00Z'
-publishDate: '2026-08-01T00:00:00Z'
+  - '通讯作者'
+  - '通讯作者'
+date: '2026-08-08T00:00:00Z'
+publishDate: '2026-08-08T00:00:00Z'
 publication_types: ['paper-conference']
-publication: In *Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026)*
-publication_short: In *KDD 2026*
-abstract: 'LLM agents often fail in environments whose rules are hidden and must be inferred through interaction, leading to repetitive trial and error. We propose TTExplore, in which a thinker model analyzes the interaction history to infer implicit rules and guide an actor, and train a 7B model, Exp-Thinker, with a stable reinforcement-learning pipeline, yielding a 14–19 point average improvement across five text-based embodied tasks.'
-summary: 'KDD 2026 (CCF-A). Co-corresponding author. Test-time deep thinking that infers implicit environment rules to guide agent exploration.'
+publication: '*Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026)*'
+publication_short: '*KDD 2026*'
+abstract: '在规则没有明确给出的环境中，TTExplore 让一个模型回顾交互历史并推断规则，再据此指导另一个模型选择动作。我们通过强化学习训练负责推断规则的模型。'
+summary: 'KDD 2026，共同通讯作者。利用测试阶段的推理发现隐含规则。'
 tags:
   - Autonomous Agents
   - Reinforcement Learning
 featured: false
+hugoblox:
+  ids:
+    doi: 10.1145/3770855.3817790
 links:
   - type: pdf
     url: https://arxiv.org/abs/2605.24828

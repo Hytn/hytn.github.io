@@ -1,4 +1,8 @@
 ---
+cascade:
+  show_date_updated: false
+  reading_time: false
+  profile: false
 title: Publications
 cms_exclude: true
 

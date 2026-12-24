@@ -25,4 +25,8 @@ tags:
   - Tool Learning
   - Reinforcement Learning
 featured: false
+build:
+  list: never
+sitemap:
+  disable: true
 ---

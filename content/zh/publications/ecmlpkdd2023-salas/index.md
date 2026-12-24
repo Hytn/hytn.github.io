@@ -10,10 +10,10 @@ authors:
 date: '2023-09-01T00:00:00Z'
 publishDate: '2023-09-01T00:00:00Z'
 publication_types: ['paper-conference']
-publication: In *Machine Learning and Knowledge Discovery in Databases (ECML-PKDD 2023)*
-publication_short: In *ECML-PKDD 2023*
-abstract: 'We propose SALAS and a new aspect information loss (AILoss) to learn aspect information to supervise the generating process. SALAS outperforms previous SOTA baselines on three MDS datasets.'
-summary: '**CCF-B**. Supervised aspect learning for multi-document summarization.'
+publication: '*Machine Learning and Knowledge Discovery in Databases (ECML-PKDD 2023)*'
+publication_short: '*ECML-PKDD 2023*'
+abstract: 'SALAS 学习一组文档从哪些方面描述同一主题，并通过额外的损失函数引导模型在摘要中保留各个方面的信息。'
+summary: 'ECML-PKDD 2023。利用有监督的方面学习改进多文档摘要。'
 tags:
   - Summarization
   - NLP

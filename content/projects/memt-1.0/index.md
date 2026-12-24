@@ -1,7 +1,7 @@
 ---
 title: "MemT-1.0"
 date: 2026-10-19
-summary: "Technical Advisor · RL Lead — memory-native foundation models (Nano 36B-A3B / Flash 288B-A17B); 100K+ downloads in the first week"
+summary: "Technical advisor and RL lead · MemT-1.0 Nano and Flash retain information across sessions. The two models passed 100K downloads in their first week."
 tags:
   - Agent Memory
   - Foundation Models
@@ -12,15 +12,15 @@ links:
     url: https://github.com/MemTensor/MemT-1.0
 ---
 
-🧠 **My role: Technical Advisor, leading the reinforcement-learning stage**
+🧠 **Technical advisor to MemTensor and reinforcement learning lead for Nano and Flash**
 
-[![Stars](https://img.shields.io/github/stars/MemTensor/MemT-1.0?style=social)](https://github.com/MemTensor/MemT-1.0) · `100K+ Downloads in Week 1`
+[![Stars](https://img.shields.io/github/stars/MemTensor/MemT-1.0?style=social)](https://github.com/MemTensor/MemT-1.0) · `100K+ downloads in the first week`
 
-MemT-1.0 makes memory an intrinsic part of the model's computation rather than an external retrieval step: a dynamic local memory and a trainable hyper-memory consolidate past interactions into a fixed-size persistent memory state, so the model can draw on prior sessions without re-reading the original text at inference time.
+I led reinforcement learning for [MemT-1.0-Nano](https://huggingface.co/MemTensor/MemT-1.0-Nano) (36B-A3B) and [MemT-1.0-Flash](https://huggingface.co/MemTensor/MemT-1.0-Flash) (288B-A17B). Both models combine dynamic local memory with a trainable hyper-memory. They retain a fixed-size state across sessions, so they can use earlier information without rereading the entire conversation.
 
-**Key results:**
-- ⚡ At a 128K history length, Nano achieves about a 1.86× end-to-end inference speedup and a 66× reduction in persistent storage compared with a full-context KV cache
-- 📈 Outperforms parametric-memory baselines on average, stays competitive with retrieval-augmented methods, and largely preserves general capabilities
-- 📦 Open-sourced in Oct. 2026 with two models (Nano 36B-A3B, Flash 288B-A17B) and a 66-page technical report; 100K+ downloads within one week of release
+**Memory and inference**
+
+- With 128K tokens of history, Nano ran about 1.86× as fast end to end and needed about 1/66 of the persistent storage of a full-context KV cache in our [technical report](https://arxiv.org/abs/2610.26825).
+- Nano and Flash together passed 100,000 Hugging Face downloads within a week of their October 2026 release. The MemT-1.0 repository passed 490 stars by December 2026.
 
 <!--more-->

@@ -8,10 +8,10 @@ authors:
 date: '2024-03-01T00:00:00Z'
 publishDate: '2024-03-01T00:00:00Z'
 publication_types: ['paper-conference']
-publication: In *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2024)*
-publication_short: In *AAAI 2024*
-abstract: 'While large language models (LLMs) exhibit impressive performance on a wide range of NLP tasks, most of them fail to learn the causality from correlation. We propose a causality-aware self-attention mechanism (CASAM) and eight kinds of legal-specific attacks for evaluation. Experimental results demonstrate CASAM achieves SOTA performances and the strongest robustness on three legal text prediction benchmarks.'
-summary: '**CCF-A**. Rethinking LLM development from the causal perspective with a legal text prediction case study.'
+publication: '*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2024)*'
+publication_short: '*AAAI 2024*'
+abstract: '法律文本预测模型可能依赖随案件变化的表面关联。我们设计了具有因果感知能力的自注意力机制，并在三项基准上用八类法律文本扰动检验模型的稳健性。'
+summary: 'AAAI 2024。从因果视角研究法律文本预测模型。'
 tags:
   - Large Language Models
   - Causality
